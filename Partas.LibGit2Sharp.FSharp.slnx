@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/misc/" >
+      <File Path=".editorconfig" />
+      <File Path="README.md"/>
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="Partas.LibGit2Sharp.FSharp/Partas.LibGit2Sharp.FSharp.fsproj" />
+  </Folder>
+</Solution>
